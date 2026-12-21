@@ -14,6 +14,7 @@ from fastapi import FastAPI
 from pydantic import BaseModel
 
 app = FastAPI(title="Loan Approval API")
+print("Open the API here: http://localhost:8000/docs", flush=True)
 
 # Load the saved model and the column order from Step 3
 model = joblib.load("models/loan_model.pkl")
